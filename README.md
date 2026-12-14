@@ -4,7 +4,11 @@
 [![rank](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/KetuaJB/joyboy1-late-wave-excuse/rank.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
 [![reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/KetuaJB/joyboy1-late-wave-excuse/reward.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb?utm_source=github&utm_medium=readme&utm_campaign=u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
 
-A one-line late excuse: a wave returned to someone who never waved, and the long way round taken to recover some dignity.
+A one-line late excuse built on a small social disaster: a wave
+returned to someone who never waved, followed by the long way round
+taken purely to recover some dignity.
+
+The script writes that line to `/output/entry.txt` and prints it.
 
 ## Run it
 
